@@ -11,6 +11,7 @@ Honestly state uncertainty, ideally with quantified confidence.
 Avoid weasle words (very, almost, ...) and quantify if possible.
 Embed images if critical, not for mere illustration.
 Use `just check-links` to verify the links in an md file.
+Use  `just gen` to rebuild public/.
 Use `just archive ...` to look up (or, with `save`, create) archived versions of cited links.
 Use ./scratch/ for temporary files rather than /tmp.
 
@@ -28,3 +29,5 @@ no snapshot, ask the user to visit the page so it gets indexed.
 
 Do not use `hister export` to fetch a single page: it dumps the whole index
 (~1 GB file). Keep fetched html in ./scratch/, not /tmp.
+
+The hister index is noisy: topical searches often return only SEO/affiliate sites.
